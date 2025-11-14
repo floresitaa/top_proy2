@@ -1,0 +1,57 @@
+# Dependencias de Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Archivos de configuración local
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+
+# Coverage directory usado por herramientas como istanbul
+coverage/
+*.lcov
+
+# Directorio de instrumentación nyc
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# Archivos opcionales de npm
+.npm
+
+# Archivo de locks (mantener solo package-lock.json si usas npm)
+yarn.lock
+pnpm-lock.yaml
+
+# Archivos de output
+dist/
+build/
+
+# Archivos de prueba de output
+test-results/
+transformacion_*.json
+validacion_*.json
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales
+*.tmp
+*.temp
